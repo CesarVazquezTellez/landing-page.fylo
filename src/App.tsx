@@ -1,11 +1,11 @@
-import { Header, Hero, } from './components/';
+import { Header, Hero, Features } from './components/';
 
 function App() {
 
   return (
     <main className='w-[375px] m-auto'>
 
-      <section className='bg-gray-500 p-6 h-[420px] relative'>
+      <section className='bg-Navy-800 p-6 h-[420px] relative'>
         <Header />
         <img
           src="/public/images/illustration-intro.png"
@@ -19,8 +19,9 @@ function App() {
         />
       </section>
 
-      <section className='bg-Navy-900'>
+      <section className='bg-Navy-900 p-6'>
         <Hero />
+        <Features />
       </section>
       
     </main>
