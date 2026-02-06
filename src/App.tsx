@@ -1,10 +1,14 @@
-import './App.css'
+import { Header } from './components/Header';
 
 function App() {
+
   return (
-    <>
-      <h1>Codingtube</h1>
-    </>
+    <main className='border border-white w-[375px] m-auto'>
+      <section className='bg-Navy-850 p-6 h-[420px]'>
+        <Header />
+      </section>
+      
+    </main>
   )
 }
 

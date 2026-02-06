@@ -1,11 +1,22 @@
-import React from 'react'
-
-const Header = () => {
+export const Header = () => {
   return (
-    <div>
-      
-    </div>
+    <header>
+      <a href="/">
+        <img src="/images/logo.svg" alt="Logo" />
+      </a>
+      <nav>
+        <ul>
+          <li>
+            <a href="#">Features</a>
+          </li>
+          <li>
+            <a href="#">Team</a>
+          </li>
+          <li>
+            <a href="#">Sign in</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
   )
 }
-
-export default Header
