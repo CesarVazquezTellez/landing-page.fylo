@@ -1,4 +1,4 @@
-import { Header, Hero, Features, MoreInformation } from './components/';
+import { Header, Hero, Features, MoreInformation, Testimonials } from './components/';
 
 function App() {
 
@@ -23,6 +23,7 @@ function App() {
         <Hero />
         <Features />
         <MoreInformation />
+        <Testimonials />
       </section>
       
     </main>
