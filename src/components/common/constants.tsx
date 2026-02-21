@@ -1,5 +1,5 @@
 import type { ContactInformation, Media, Feature, Testimonial } from '../types/type';
-import { FacebookIcon } from '../footer/Facebook-icon';
+import { FacebookIcon } from '../footer/facebook-icon';
 import { XIcon } from '../footer/x-icon';
 import { InstagramIcon } from '../footer/instagram-icon';
 
