@@ -1,7 +1,7 @@
 import type { ContactInformation, Media, Feature, Testimonial } from '../types/type';
 import { FacebookIcon } from '../footer/Facebook-icon';
-import { XIcon } from '../../components/footer/x-icon';
-import { InstagramIcon } from '../../components/footer/instagram-icon';
+import { XIcon } from '../footer/x-icon';
+import { InstagramIcon } from '../footer/instagram-icon';
 
 export const contactInformation: ContactInformation[] = [
   {
