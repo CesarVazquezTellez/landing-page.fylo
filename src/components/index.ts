@@ -5,3 +5,5 @@ export { Hero } from "./Hero";
 export { Button } from "./Button";
 export { Features } from "./Features";
 export { MoreInformation } from "./More_Information";
+export { Form } from './Form';
+export { Footer } from './footer/footer'
