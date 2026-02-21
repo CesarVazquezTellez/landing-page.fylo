@@ -1,4 +1,4 @@
-import { TestimonialCard } from "./testimonial-card";
+import { TestimonialCard } from "./Testimonial-card";
 interface Testimonial {
     name: string;
     role: string;
